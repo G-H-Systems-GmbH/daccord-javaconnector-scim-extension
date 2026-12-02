@@ -8,6 +8,8 @@ The extension connects daccord via the JavaConnector to any system that offers *
 
 Version 2.0 is for **daccord 2.3** (Java 21, Tomcat 11). For daccord 2.2 there is the 1.0 line.
 
+The source code is available as a code example on GitHub: [https://github.com/G-H-Systems-GmbH/daccord-javaconnector-scim-extension](https://github.com/G-H-Systems-GmbH/daccord-javaconnector-scim-extension).
+
 ## Contents
 
 - [Features](#features)
@@ -231,7 +233,7 @@ The server is then available at `http://localhost:30880/v2` (Basic Auth, test cr
 ```bash
 mvn clean package
 mkdir -p ~/scimtest && cp examples/*.xml ~/scimtest/
-cp target/daccord-javaconnector-scim-extension-2.0.0-runnable.jar ~/scimtest/
+cp target/daccord-javaconnector-scim-extension-2.0.1-runnable.jar ~/scimtest/
 cd ~/scimtest
 ```
 
@@ -240,7 +242,7 @@ Enter base URL, user and password in `gpconnect.xml`. Replace `YOUR_…` in the 
 ### Call
 
 ```bash
-java -Dlog4j2.level=DEBUG [-Ddecryptionhash=<hash>] -jar daccord-javaconnector-scim-extension-2.0.0-runnable.jar \
+java -Dlog4j2.level=DEBUG [-Ddecryptionhash=<hash>] -jar daccord-javaconnector-scim-extension-2.0.1-runnable.jar \
   <action> gpconnect.xml [<file>.xml] [output-directory]
 ```
 

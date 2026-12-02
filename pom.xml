@@ -2,7 +2,7 @@
 	<modelVersion>4.0.0</modelVersion>
 	<groupId>de.guh.extension.connector</groupId>
 	<artifactId>daccord-javaconnector-scim-extension</artifactId>
-	<version>2.0.0</version>
+	<version>2.0.1</version>
 	<name>daccord-javaconnector-scim-extension</name>
 	<description>daccord JavaConnector Extension for SCIM 2.0 (RFC 7643/7644)</description>
 	<properties>
